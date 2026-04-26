@@ -1,0 +1,20 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    Flipkart Automation - TestNG Suite
+    Run:  mvn test  (uses this file automatically via maven-surefire-plugin)
+    Tags: Edit TestRunner.java @CucumberOptions tags to run @smoke or @regression
+-->
+<suite name="Flipkart Automation Suite" verbose="1" parallel="false">
+
+    <listeners>
+        <listener class-name="org.testng.reporters.SuiteHTMLReporter"/>
+    </listeners>
+
+    <test name="Flipkart Regression Tests">
+        <classes>
+            <class name="com.flipkart.runner.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>

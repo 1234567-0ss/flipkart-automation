@@ -1,0 +1,30 @@
+# Maven build output
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+logs/
+
+# Reports (generated at runtime — open HTML files in browser after run)
+test-output/
+target/extent-reports/
+target/cucumber-reports/
+target/screenshots/
+target/logs/
+
+# Portable tools (downloaded by setup.ps1 — NOT committed to git)
+# Each developer runs setup.ps1 once on their machine
+tools/jdk17/
+tools/maven/
+
+# OS
+.DS_Store
+Thumbs.db
